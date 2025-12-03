@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            height: 100vh;
+            gap: 10px;
+        }
+
+        .btt {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 3px;
+        }
+
+        .btt2 {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 3px;
+        }
+
+        .btt:hover {
+            background-color: darkgreen;
+            transition: all 2s ease-in;
+        }
+
+        .btt2:active {
+            background-color: rgb(8, 252, 8);
+            transition: all 2s ease-in;
+        }
+        .parent:first-child:hover {
+            color: blue;
+        }
+        input{
+            outline: none;
+        }
+        input:focus{
+            border: 2px solid black;
+            border-radius: 3px;
+        }
+        .parent p:first-child{
+            color: blue;
+        }
+        .parent p:last-child{
+            color: chartreuse;
+        }
+        p::before{
+            content: "❤️";
+        }
+        p::after{
+            content: "😘";
+        }
+        p::first-letter{
+            color: blueviolet;
+            width: 200px;
+        }
+    </style>
+</head>
+
+<body>
+    <button class="btt">
+        I LOVE YOU
+    </button> <br>
+    <button class="btt2">
+        I LOVE YOU
+    </button> <br>
+    <input placeholder="input " type="text">
+    <div class="parent">
+       <p>i love you so much no metter you cheated me </p>
+       <p>i love you so much no metter you cheated me </p>
+       <p>i love you so much no metter you cheated me </p>
+    </div>
+</body>
+
+</html>

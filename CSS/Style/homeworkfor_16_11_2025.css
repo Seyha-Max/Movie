@@ -1,0 +1,129 @@
+body{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+}
+main{
+    width: 60%;
+    height: 90%;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    padding: 50px;
+    
+}
+header{
+    display: flex;
+    gap: 50px;
+}
+header .m1{
+    width: 15rem;
+    height: 28rem;
+}
+.m1{
+    display: grid;
+    grid-template-rows: 1fr 2fr 3fr;
+}
+.m2{
+    display: grid;
+    grid-template-rows: 1fr 3fr 2fr 1fr;
+
+}
+.hchild{
+    background-color: black;
+}
+.aschild{
+    background-color: aqua;
+}
+.fchild{
+    background-color: blue;
+}
+.h2{
+    background-color: black;
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+.a2{
+    background-color: blueviolet;
+    grid-column: 1/4;
+    grid-row: 2/3;
+}
+.f2{
+    background-color: brown;
+    grid-column: 1/4;
+    grid-row: 3/4;
+}
+.ac2{
+    display: grid;
+    grid-column: 1/2;
+    background-color: black;
+}
+.ac3{
+    display: grid;
+    grid-column: 2/3;
+    background-color: rgb(214, 20, 20);
+}
+.ac4{
+    display: grid;
+    grid-column: 3/4;
+    background-color: rgb(16, 204, 72);
+}
+
+
+
+
+header .m2{
+    width: 15rem;
+    height: 28rem;
+    background-color: gray;
+}
+header .m3{
+    width: 15rem;
+    height: 28rem;
+    background-color: gray;
+}
+header .m4{
+    width: 15rem;
+    height: 28rem;
+    background-color: gray;
+}
+header .d1{
+    background-color: rgb(12, 247, 129);
+}
+header .d2{
+    background-color: aqua;
+}
+header .d3{
+    background-color: aqua;
+}
+footer{
+    display: flex;
+    gap: 50px;
+}
+footer .f1{
+    display: grid;
+    gap: 30px;
+    width: 15rem;
+    height: 28rem;
+    background-color: gray;
+}
+footer .f2{
+    display: grid;
+    gap: 30px;
+    width: 15rem;
+    height: 28rem;
+    background-color: gray;
+}
+footer .f3{
+    display: grid;
+    gap: 30px;
+    width: 15rem;
+    height: 28rem;
+    background-color: gray;
+}
+footer .f4{
+    display: grid;
+    gap: 30px;
+    width: 15rem;
+    height: 28rem;
+    background-color: gray;
+}

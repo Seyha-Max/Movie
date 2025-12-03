@@ -1,0 +1,21 @@
+h1{
+    color: blue ;
+}
+p{
+    font-size: 16px ;
+    color: red ;
+}
+#paragraph{
+    font-size: 20px ;
+    color: green ;
+    font-weight: bold;
+}
+.box{
+    border: black solid 2px;
+    text-align: center;
+    padding: 300px ;
+    background-color: lightgray;
+    border-radius: 60px 40px 20px 5px;
+    box-shadow: 4px 4px 5px gray ;
+
+}

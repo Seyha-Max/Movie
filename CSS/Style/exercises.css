@@ -1,0 +1,50 @@
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 20px 0px 0px 0px;
+}
+#box2{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    border-radius: 0px 20px 20px 0px;
+}
+.box3{
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    border-radius: 20px 0px 20px 0px;
+}
+div{
+    width: 100px;
+    height: 100px;
+    background-color: gray;
+    border-radius: 50%;
+}
+.box5{
+    width: 400px;
+    height: 100px;
+    background-color: white;
+    border-radius: 0px 20px 0px 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    text-align: center;
+    padding: 10px;
+}
+#box6{
+    width: 600px;
+    height: 200px;
+    background-color: white;
+    border-radius: 0px 20px 0px 20px;
+    padding: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+}
+.text1{
+    color: blue;
+    text-shadow: 8px 8px 8px gray;
+    
+}
+.text2{
+    color: red;
+}

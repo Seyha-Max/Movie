@@ -1,0 +1,62 @@
+.containermovie{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(12, 12, 12);
+  
+
+}
+h1{
+    color: white;
+}
+.scrol_movi{
+    width: 100%;
+    height: 250px;
+    grid-auto-flow: column;
+    display: grid;
+    overflow-x: auto;
+    grid-auto-columns:200px ;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    position: relative;
+
+
+}
+.scrol_movi::-webkit-scrollbar{
+    display: none;
+}
+
+.card > img{
+    width: 90%;
+    height: 250px;
+
+  
+   
+    
+}
+
+.ep{
+    position: absolute;
+    top: 80%;
+    left: 10%;
+    color: wheat;
+    
+}
+
+.card{
+    position: relative;
+    scroll-snap-align: start;
+    margin-right: 15px;
+
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.text{
+    font-size: 20px;
+    text-align: center;
+    padding: 10px;
+    color: rgb(10, 0, 0);
+    text-shadow: 5px 5px 5px black;
+    font-weight: bold; 
+}

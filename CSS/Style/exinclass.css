@@ -1,0 +1,77 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.main{
+    width: 50%;
+    height: 700px;
+    background-color: gray;
+    border: 2px solid black;
+}
+main{
+    width: 99%;
+    height: 100px;
+    border: 2px solid black;
+}
+.left{
+    width: 30%;
+    height: 593px;
+    border: 2px solid black;
+}
+.right{
+    width: 350px;
+    height: 292px;
+    border: 2px solid black;
+    
+}
+.flex{
+    display: flex;
+   
+}
+.btt{
+        width: 350px;
+    height: 297px;
+    
+}
+.drr{
+    flex-direction: column;
+}
+.bttom{
+    width: 350px;
+    height: 146px;
+    
+}
+.top{
+    width: 354px;
+    height: 144px;
+    display: flex;
+    
+
+}
+.a{
+    width: 119px;
+    height: 150px;
+     border: 2px solid black;
+    
+}
+.b{
+    width: 119px;
+    height: 150px;
+     border: 2px solid black;
+
+}
+.c{
+    width: 119px;
+    height: 150px;
+     border: 2px solid black;
+
+}
+.e{
+    width: 116px;
+    height: 145px;
+     border: 2px solid black;
+}
+
+

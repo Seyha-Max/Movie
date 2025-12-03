@@ -1,0 +1,49 @@
+Gap = linespace we use it like margin also
+    justify-content: space-between;
+    justify-content: space-around;
+    justify-content: space-evenly;
+Vh= View hight
+
+17/11/2025
+ -tranform
+If we want to chang X and Y we use translate 
+translate: translate (value, value)
+
+If we want to change only Y or X we use translate
+tranform: tranformX(value,value)
+tranform: tranformY(value,value)
+ -transection
+    timing function have 5type 
+    1 ease 
+    2 ease in : slow start
+    3 ease out: slow end
+    4 ease in out : slow start and end
+    5 Linear :
+
+18/11/2025
+ PsewdoClass 
+  1 hover 
+  2 active 
+  3 focus
+  4 first-child
+  5 last-child
+Psewdo element
+  1 before
+  2 after 
+  3 first-letter 
+  4 last-linespace
+19/11/2025
+Position
+  position that very usefull is 
+   1 relative
+   2 absolute
+   3 fixed
+   4 sticky
+Position : relative ; use when we want to aplly style like left or right or something 
+Position : absolute ; we use it when we want to put the box or style on thee top
+
+
+sql server review
+
+
+ 

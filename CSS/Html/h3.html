@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid With Middle Row</title>
+
+    <style>
+      .wrapper {
+        width: 500px;
+        height: 700px;
+        border: 2px solid #000;
+        margin: 20px auto;
+
+        display: grid;
+        grid-template-columns: 1fr 3fr; /* left + right */
+        grid-template-rows: 1fr 1fr 1fr 1fr; /* 4 rows */
+      }
+
+      .box {
+        border: 1px solid black;
+      }
+
+      /* Left long column */
+      .left {
+        background-color: rgb(212, 180, 245);
+        grid-column: 1 / 2;
+        grid-row: 1 / 5; /* spans all 4 rows */
+      }
+
+      /* Right row 1 */
+      .r1 {
+        background-color: beige;
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+      }
+
+      /* Right row 2 (NEW middle row) */
+      .r2 {
+        background-color: blanchedalmond;
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+      }
+
+      /* Right row 3 */
+      .r3 {
+        background-color: blueviolet;
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+      }
+
+      /* Right row 4 (3 columns) */
+      .r4 {
+        background-color: aquamarine;
+        background-color: blue;
+        grid-column: 2 / 3;
+        grid-row: 4 / 5;
+
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+
+      .r4 div {
+        background-color: aqua;
+        border: 1px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="box left"></div>
+
+      <div class="box r1"></div>
+      <div class="box r2"></div>
+      <!-- middle new row -->
+      <div class="box r3"></div>
+
+      <div class="r4">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+  </body>
+</html>
